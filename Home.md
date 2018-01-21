@@ -36,7 +36,8 @@ Voici un exemple de chaine json qui peut générer un formulaire
 `"contentType":"text"`
   
 `}]`> 
-Si vous utiliser cette chaine dans votre activité(voir le code ci-dessous) vous aurai un formulaire de 4 EditText dont le premier et le quatrème  permettent de saisir un texte, le second permet de saisir un nombre, le troisième de saisir un numéro  téléphone
+![formulaire](https://github.com/firminApp/FormGeneratorDemo/blob/master/Screenshot_2018-01-21-11-59-20.png)
+## dans votre Activity
 
 `@Override`
     `protected void onCreate(Bundle savedInstanceState) {`
